@@ -1,5 +1,10 @@
 import XCTest
+// The module is named "Plugin" in the Xcode project and "CapacitorPassToWalletPlugin" in Package.swift.
+#if canImport(CapacitorPassToWalletPlugin)
+@testable import CapacitorPassToWalletPlugin
+#else
 @testable import Plugin
+#endif
 
 class CapacitorPassToWalletTests: XCTestCase {
 
