@@ -18,13 +18,14 @@ npx cap sync
 | 6.x               | 3.x            |
 | 7.x               | 7.x            |
 | 8.x               | 8.x            |
+| 9.x               | 9.x            |
 
-## Requirements (Capacitor 8)
+## Requirements (Capacitor 9)
 
-- `@capacitor/core` `>=8.0.0`
-- iOS deployment target: `15.0+`
-- Android `minSdkVersion`: `24+`
-- Android build defaults in this plugin: `compileSdkVersion 36`, `targetSdkVersion 36`, Java `21`
+- `@capacitor/core` `>=9.0.0`
+- iOS deployment target: `16.0+`
+- Android `minSdkVersion`: `26+`
+- Android build defaults in this plugin: `compileSdkVersion 37`, Java `21`, Android Gradle Plugin `9.4.1`
 
 ## API
 
