@@ -26,6 +26,7 @@ npx cap sync
 - iOS deployment target: `16.0+`
 - Android `minSdkVersion`: `26+`
 - Android build defaults in this plugin: `compileSdkVersion 37`, Java `21`, Android Gradle Plugin `9.4.1`
+- iOS apps can use either CocoaPods or Swift Package Manager; `npx cap sync` picks the one the app is set up with
 
 ## API
 
