@@ -11,6 +11,7 @@
     "android/build.gradle",
     "dist/",
     "ios/Plugin/",
+    "ios/PluginTests/",
     "AtrooCapacitorPassToWallet.podspec",
     "Package.swift"
   ],
